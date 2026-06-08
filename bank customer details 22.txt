@@ -1,0 +1,14 @@
+INTRODUCTION
+Bank customer details in this topic it is used to collect the details of the customer because it is very useful for the bank safety measures and in this if anything threat happens we can find out easly by using the customer details
+
+FUNCTIONAL REQUIREMENTS
+Because of bank customer details we can easily find the details of the customer
+
+NON FUNCTIONAL REQUIREMENTS
+Because of asking bank customer details it takes more time to collect because of this the bank will be full of customers
+
+SCOPE
+By collecting bank customer details it will be easy to find customer
+
+CONCLUSION
+This is the use 
